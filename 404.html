@@ -15,7 +15,7 @@
 :root{
   --cream:#fbf4ea; --cream2:#f3e9d9; --terra:#c8633f; --terra2:#dd7549; --clay:#a14e30;
   --teal:#1f5e5b; --teal2:#2c7a76; --amber:#e3a13c; --ink:#2a211b; --ink2:#3d3128;
-  --mute:#7d7062; --line:#e7d9c4; --sage:#8fa68a; --paper:#fffdf8; --olive:#6b7a4f;
+  --mute:#74685a; --line:#e7d9c4; --sage:#8fa68a; --paper:#fffdf8; --olive:#6b7a4f;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -31,7 +31,7 @@ header{position:sticky;top:0;z-index:300;background:rgba(251,244,234,.9);backdro
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
 .wordmark{font-family:'Libre Caslon Display',serif;font-size:1.34rem;color:var(--ink);display:flex;align-items:center;gap:9px}
 .wordmark svg{width:25px;height:25px}
-.wordmark .b{color:var(--terra)}
+.wordmark .b{color:var(--clay)}footer .wordmark .b,.foot-wm .b{color:#e08660}
 .navlinks{display:flex;gap:26px;align-items:center}
 .navlinks a{color:var(--ink2);font-size:.93rem;font-weight:500;transition:color .2s}
 .navlinks a:hover{color:var(--terra)}
@@ -161,7 +161,7 @@ footer{background:var(--ink);color:#c9bba9;padding:60px 0 30px}
 .foot-grid p{font-size:.91rem;margin-bottom:9px;color:#c9bba9}
 .foot-wm{font-family:'Libre Caslon Display',serif;font-size:1.36rem;color:var(--cream);margin-bottom:12px}
 .foot-wm .b{color:var(--terra2)}
-.foot-bottom{border-top:1px solid #463a2e;padding-top:24px;text-align:center;font-size:.84rem;color:#8a7c6a}
+.foot-bottom{border-top:1px solid #463a2e;padding-top:24px;text-align:center;font-size:.84rem;color:#9c8e7b}
 .foot-bottom a{color:var(--amber)}
 
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
@@ -220,7 +220,12 @@ footer{background:var(--ink);color:#c9bba9;padding:60px 0 30px}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8007NPDKXD"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8007NPDKXD');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
-<style id="egx-css">.egx{max-width:980px;margin:2.2rem auto;padding:1.4rem 1.2rem;border:1px solid rgba(0,0,0,.12);border-radius:14px;background:#fff;color:#1b2730}.egx h2,.egx h3{margin:0 0 .4rem;font-size:1.35rem;line-height:1.25;color:#1b2730}.egx p{margin:0 0 .8rem;color:#3b4852;font-size:.98rem}.egx .eg-widget{min-height:280px}.egx .egx-disc{font-size:.82rem;color:#55626c;margin:.8rem 0 0}.egx .egx-disc a{color:inherit;text-decoration:underline}@media(max-width:600px){.egx{margin:1.6rem 12px;padding:1rem .8rem}.egx .eg-widget{min-height:400px}}</style>
+<style id="egx-css">.egx{max-width:980px;margin:2.2rem auto;padding:1.4rem 1.2rem;border:1px solid rgba(0,0,0,.12);border-radius:14px;background:#fff;color:#1b2730}.egx h2,.egx h3{margin:0 0 .4rem;font-size:1.35rem;line-height:1.25;color:#1b2730}.egx p{margin:0 0 .8rem;color:#3b4852;font-size:.98rem}.egx .eg-widget{min-height:280px}.egx .egx-disc{font-size:.82rem;color:#55626c;margin:.8rem 0 0}.egx .egx-disc a{color:inherit;text-decoration:underline}@media(max-width:600px){.egx{margin:1.6rem 12px;padding:1rem .8rem}.egx .eg-widget{min-height:400px}}.scx-note a,footer a[rel="nofollow"],footer a[href^="tel:"]{text-decoration:underline}</style>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body>
 
@@ -274,6 +279,7 @@ footer{background:var(--ink);color:#c9bba9;padding:60px 0 30px}
       <p>&copy; 2026 Belize Monthly Rentals. Powered by Eye To Ad Media</p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <script>
